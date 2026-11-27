@@ -1,3 +1,1 @@
-document.querySelector("button").addEventListener("click", function() {
-    alert("Welcome to my first website!");
-});
+alert("Welcome to Usman's Portfolio! Thanks for visiting.");
