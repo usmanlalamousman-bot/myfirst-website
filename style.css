@@ -1,97 +1,95 @@
 
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: lightblue;
+    background: #080808;
+    color: white;
     font-family: Arial, sans-serif;
     text-align: center;
+    margin: 0;
 }
 
-h1 {
-    color: darkblue;
-    font-size: 40px;
-}
-
-p {
-    color: black;
-    font-size: 20px;
-}
-
-button {
-    background-color: blue;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 8px;
-}
-body {
-    background-color: lightblue;
-    font-family: Arial, sans-serif;
-    text-align: center;
-}
-
-h1 {
-    color: darkblue;
-    font-size: 40px;
-}
-
-p {
-    color: black;
-    font-size: 20px;
-}
-
-button {
-    background-color: blue;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 8px;
-}nav {
-    background-color: darkblue;
-    padding: 15px;
+nav {
+    background: #111111;
+    padding: 22px;
+    border-bottom: 1px solid #D4AF37;
+    position: sticky;
+    top: 0;
 }
 
 nav a {
-    color: white;
+    color: #D4AF37;
     text-decoration: none;
     margin: 15px;
-    font-size: 18px;
+    font-weight: bold;
 }
 
 nav a:hover {
-    color: yellow;
-}body {
-    margin: 0;
-    padding: 0;
+    color: white;
+}
+
+h1 {
+    color: #D4AF37;
+    font-size: 44px;
+    margin-top: 60px;
+}
+
+h2 {
+    color: #D4AF37;
+}
+
+p {
+    color: #eeeeee;
+    font-size: 18px;
+    line-height: 1.7;
 }
 
 section {
-    padding: 30px;
+    background: #151515;
+    border: 1px solid #8f7625;
+    border-radius: 15px;
+    padding: 35px 20px;
+    margin: 30px auto;
+    max-width: 800px;
+}
+
+img {
+    width: 300px;
+    max-width: 90%;
+    border-radius: 15px;
+    border: 2px solid #D4AF37;
+}
+
+button {
+    background: #D4AF37;
+    color: #080808;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.05);
 }
 
 footer {
-    background-color: darkblue;
-    color: white;
-    padding: 15px;
-    text-align: center;
-}button:hover {
-    background-color: darkblue;
-    cursor: pointer;
-    transform: scale(1.05);
-}@media (max-width: 600px) {
+    background: #111111;
+    border-top: 1px solid #D4AF37;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
     h1 {
-        font-size: 28px;
+        font-size: 30px;
     }
 
     nav a {
         display: inline-block;
-        margin: 5px;
-        font-size: 16px;
+        margin: 7px;
     }
-
-    img {
-        max-width: 100%;
-        height: auto;
-    }
-}body {
-    background-image: url("https://picsum.photos/1200/800");
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
 }
