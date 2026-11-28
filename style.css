@@ -92,4 +92,18 @@ footer {
         display: inline-block;
         margin: 7px;
     }
+}h1 {
+    animation: appear 2s ease-in-out;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
