@@ -334,3 +334,53 @@ footer {
         width: var(--progress);
     }
 }
+/* Mobile-friendly design */
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .project-container {
+        justify-content: center;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 280px;
+        box-sizing: border-box;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
+
+    section {
+        padding: 25px 15px;
+    }
+}
