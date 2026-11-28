@@ -160,3 +160,27 @@ footer {
 .light-mode nav a {
     color: #9b7610;
 }
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: #222222;
+    border: 2px solid #D4AF37;
+    border-radius: 12px;
+    padding: 25px;
+    width: 280px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 15px #D4AF37;
+}
+
+.project-card h3 {
+    color: #D4AF37;
+}
