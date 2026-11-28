@@ -184,3 +184,26 @@ footer {
 .project-card h3 {
     color: #D4AF37;
 }
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.about-container img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.about-text {
+    max-width: 400px;
+    text-align: left;
+}
+
+.about-text h3 {
+    color: #D4AF37;
+}
