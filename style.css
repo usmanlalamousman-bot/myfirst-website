@@ -134,3 +134,29 @@ footer {
         border-color: transparent;
     }
 }
+.light-mode {
+    background: #f5f5f5;
+    color: #222222;
+}
+
+.light-mode nav,
+.light-mode footer {
+    background: #ffffff;
+}
+
+.light-mode section {
+    background: #ffffff;
+}
+
+.light-mode p {
+    color: #333333;
+}
+
+.light-mode h1,
+.light-mode h2 {
+    color: #9b7610;
+}
+
+.light-mode nav a {
+    color: #9b7610;
+}
