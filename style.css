@@ -384,3 +384,53 @@ footer {
         padding: 25px 15px;
     }
 }
+.main-footer {
+    background: #080808;
+    color: white;
+    text-align: center;
+    padding: 50px 20px 25px;
+    border-top: 2px solid #D4AF37;
+}
+
+.main-footer h2 {
+    color: #D4AF37;
+    font-size: 30px;
+    letter-spacing: 4px;
+}
+
+.main-footer p {
+    color: #cccccc;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #D4AF37;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.github-link {
+    display: inline-block;
+    color: #080808;
+    background: #D4AF37;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.copyright {
+    margin-top: 35px;
+    font-size: 13px;
+}
