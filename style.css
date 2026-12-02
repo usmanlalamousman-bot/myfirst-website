@@ -467,3 +467,54 @@ footer {
     font-size: 11px;
     letter-spacing: 3px;
 }
+.contact-form {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #151515;
+    border: 1px solid #D4AF37;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-sizing: border-box;
+}
+
+.contact-form label {
+    color: #D4AF37;
+    font-weight: bold;
+    text-align: left;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    background: #080808;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #D4AF37;
+}
+
+.contact-form button {
+    background: #D4AF37;
+    color: #080808;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact-form button:hover {
+    background: #f5d76e;
+}
